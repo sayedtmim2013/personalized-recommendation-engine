@@ -1,250 +1,169 @@
-# Personalized Recommendations Engine
+# Personalized Recommendation Engine
 
-A cutting-edge recommendation engine that delivers personalized music and movie suggestions powered by advanced AI algorithms. Built with modern web technologies and deployed on Firebase for scalability and performance.
+Full-stack web application for personalized **music** and **movie** recommendations. Users sign in with Firebase, upload listening history or ratings (CSV), and receive ranked suggestions with optional YouTube previews.
 
-## 🌟 Overview
-
-The Personalized Recommendations Engine is a comprehensive platform that combines user behavior analysis, collaborative filtering, and content-based recommendation algorithms to provide users with highly accurate and personalized content suggestions. Whether you're looking for your next favorite song or discovering hidden gem movies, our engine learns from your preferences to deliver increasingly relevant recommendations.
-
-## ✨ Key Features
-
-### 🎵 **Music Discovery**
-- **Smart Recommendations**: AI-powered suggestions based on listening history and preferences
-- **Genre Exploration**: Discover new artists and albums across different musical styles
-- **Trending Analysis**: Stay updated with what's popular while maintaining personal taste
-- **Playlist Generation**: Automated playlist creation based on mood and activity
-
-### 🎬 **Movie Recommendations**
-- **Personalized Suggestions**: Find films that match your unique taste profile
-- **Hidden Gems**: Discover lesser-known movies that align with your preferences
-- **Genre Intelligence**: Smart categorization and cross-genre recommendations
-- **Watchlist Management**: Organize and prioritize your viewing queue
-
-### 🔐 **User Experience**
-- **Secure Authentication**: Firebase-powered user registration and login
-- **Profile Management**: Detailed user preference tracking and customization
-- **Modern UI/UX**: Responsive, accessible design with dark/light theme support
-- **Real-time Updates**: Live recommendation updates as preferences evolve
-
-### 🚀 **Technical Excellence**
-- **Cloud-Native**: Built on Firebase for scalability and reliability
-- **API-First**: RESTful APIs for seamless integration
-- **Performance Optimized**: Fast loading times and efficient data processing
-- **Mobile Responsive**: Works perfectly on all device sizes
-
-## 🛠️ Technology Stack
-
-### **Frontend**
-- **HTML5/CSS3**: Modern semantic markup with advanced styling
-- **JavaScript ES6+**: Vanilla JS with modern features
-- **CSS Variables**: Dynamic theming and responsive design
-- **Progressive Web App**: Offline capabilities and app-like experience
-
-### **Backend**
-- **Node.js**: Server-side JavaScript runtime
-- **Express.js**: Fast, unopinionated web framework
-- **Firebase Admin SDK**: Server-side Firebase integration
-- **RESTful APIs**: Clean, documented API endpoints
-
-### **Database & Services**
-- **Firebase Firestore**: NoSQL database for user data and preferences
-- **Firebase Authentication**: Secure user management
-- **Firebase Hosting**: Global CDN and static hosting
-- **Firebase Security Rules**: Granular access control
-
-### **Development & Deployment**
-- **Git Version Control**: Collaborative development workflow
-- **Firebase CLI**: Command-line deployment and management
-- **Environment Configuration**: Secure credential management
-- **CI/CD Ready**: Automated testing and deployment pipelines
-
-## 🚀 Quick Start
-
-### **Prerequisites**
-- Node.js 18+ installed
-- Firebase CLI installed (`npm install -g firebase-tools`)
-- Git for version control
-
-### **Local Development Setup**
-
-1. **Clone the Repository**
-   ```bash
-   git clone https://github.com/yourusername/personalized-recommendation-engine.git
-   cd personalized-recommendation-engine
-   ```
-
-2. **Install Dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Choose Your Environment**
-
-   **Option A: Firebase Integration (Recommended)**
-   ```bash
-   # Follow Firebase setup guide
-   npm run start:firebase
-   ```
-
-   **Option B: Local SQLite Development**
-   ```bash
-   npm start
-   ```
-
-4. **Access the Application**
-   - Local: `http://localhost:3000` (SQLite) or `http://localhost:3001` (Firebase)
-   - Live: `https://personalizedreceng.web.app`
-
-### **Firebase Configuration**
-
-1. **Create Firebase Project**
-   - Visit [Firebase Console](https://console.firebase.google.com)
-   - Create new project: `personalizedreceng`
-
-2. **Enable Services**
-   - Authentication (Email/Password)
-   - Firestore Database
-   - Hosting
-
-3. **Configure Credentials**
-   - Download service account key
-   - Place as `firebase-service-account.json`
-   - Update Firebase config in `public/firebase-config.js`
-
-4. **Deploy**
-   ```bash
-   firebase login
-   firebase deploy
-   ```
-
-## 📁 Project Architecture
-
-```
-personalized-recommendation-engine/
-├── public/                          # Frontend assets
-│   ├── styles.css                   # Modern CSS with design system
-│   ├── firebase-config.js          # Firebase client configuration
-│   ├── index.html                  # Landing page with hero section
-│   ├── login.html                  # Authentication page
-│   ├── signup.html                 # User registration
-│   └── welcome.html                # Post-login welcome
-├── server-firebase.js              # Firebase-enabled server
-├── index.js                        # SQLite development server
-├── firebase.json                   # Firebase hosting configuration
-├── firestore.rules                 # Database security rules
-├── .firebaserc                     # Firebase project settings
-├── package.json                    # Dependencies and scripts
-├── FIREBASE_SETUP.md              # Detailed setup instructions
-├── DEPLOYMENT_GUIDE.md            # Deployment walkthrough
-└── README.md                      # This file
-```
-
-## 🔧 Development Commands
-
-```bash
-# Development servers
-npm start                    # SQLite development server
-npm run start:firebase      # Firebase development server
-
-# Firebase deployment
-firebase login              # Authenticate with Firebase
-firebase deploy             # Deploy to Firebase hosting
-firebase deploy --only hosting  # Deploy only frontend
-firebase deploy --only firestore:rules  # Deploy only database rules
-
-# Git workflow
-git checkout -b feature-name    # Create feature branch
-git add . && git commit -m "message"  # Commit changes
-git push origin feature-name   # Push to remote
-```
-
-## 🌐 Live Application
-
-- **Production URL**: [https://personalizedreceng.web.app](https://personalizedreceng.web.app)
-- **Firebase Console**: [Project Dashboard](https://console.firebase.google.com/project/personalizedreceng)
-- **API Documentation**: Available in `/api` endpoints
-
-## 📊 Current Status
-
-### ✅ **Completed Features**
-- Modern, responsive UI with professional design
-- Complete user authentication system
-- Firebase integration with Firestore database
-- Secure API endpoints for user management
-- Production-ready deployment configuration
-- Comprehensive documentation and setup guides
-
-### 🚧 **In Development**
-- Recommendation algorithm implementation
-- User preference tracking system
-- Content management interface
-- Advanced analytics dashboard
-
-### 🎯 **Future Roadmap**
-- [ ] **Machine Learning Integration**: TensorFlow.js for client-side ML
-- [ ] **Advanced Algorithms**: Collaborative filtering and content-based filtering
-- [ ] **Real-time Recommendations**: WebSocket-based live updates
-- [ ] **Mobile App**: React Native or Flutter application
-- [ ] **Social Features**: User profiles, sharing, and social recommendations
-- [ ] **Content API**: Integration with Spotify, Netflix, and other content providers
-- [ ] **Analytics Dashboard**: User behavior insights and recommendation performance
-- [ ] **A/B Testing**: Recommendation algorithm optimization
-
-## 🤝 Contributing
-
-We welcome contributions! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-### **Development Guidelines**
-- Follow existing code style and conventions
-- Write meaningful commit messages
-- Add tests for new features
-- Update documentation as needed
-- Ensure mobile responsiveness
-
-## 📚 Documentation
-
-- **[Firebase Setup Guide](FIREBASE_SETUP.md)**: Complete Firebase configuration walkthrough
-- **[Deployment Guide](DEPLOYMENT_GUIDE.md)**: Step-by-step deployment instructions
-- **[API Documentation](docs/API.md)**: RESTful API endpoints and usage examples
-- **[Contributing Guidelines](CONTRIBUTING.md)**: Development standards and best practices
-
-## 🔒 Security
-
-- **Authentication**: Firebase Authentication with secure token management
-- **Database Security**: Firestore rules ensure users can only access their own data
-- **API Security**: Input validation and sanitization on all endpoints
-- **HTTPS**: All communication encrypted in transit
-- **Environment Variables**: Sensitive credentials stored securely
-
-## 📈 Performance
-
-- **Fast Loading**: Optimized CSS and JavaScript bundles
-- **CDN Delivery**: Firebase Hosting provides global edge caching
-- **Database Optimization**: Efficient Firestore queries and indexing
-- **Mobile Performance**: Responsive design with touch-optimized interactions
-
-## 🆘 Support
-
-- **Issues**: [GitHub Issues](https://github.com/yourusername/personalized-recommendation-engine/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/personalized-recommendation-engine/discussions)
-- **Email**: support@personalizedreceng.com
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Firebase team for excellent developer tools
-- The open-source community for inspiration and libraries
-- Users who provide feedback and help improve the platform
+**Live demo:** [personalized-recommendation-engine-chi.vercel.app](https://personalized-recommendation-engine-chi.vercel.app)
 
 ---
 
-**Built with ❤️ for discovering amazing content**
+## Highlights
+
+- **Two-tower retrieval** — Separate user and item embedding towers; recommendations ranked by cosine similarity
+- **Music & movies** — Listening-history signals (completion, likes, skips) and collaborative filtering from user ratings
+- **Production-style stack** — Node.js/Express API, Firebase Auth + Firestore, static frontend, deployed on Vercel
+- **End-to-end flow** — Auth, dashboard, CSV upload, recommendation APIs, and responsive UI
+- **Tests** — Playwright specs for navigation and profile flows (`Tests/Playwright/`)
+
+---
+
+## How it works
+
+```mermaid
+flowchart LR
+  subgraph ingest [Data ingest]
+    CSV[CSV upload]
+  end
+  subgraph towers [Two-tower model]
+  UT[User tower]
+  IT[Item tower]
+  end
+  subgraph match [Ranking]
+  CS[Cosine similarity]
+  TOP[Top-k results]
+  end
+  CSV --> UT
+  CSV --> IT
+  UT --> CS
+  IT --> CS
+  CS --> TOP
+  TOP --> YT[YouTube preview optional]
+```
+
+| Domain | User signals | Item features | Output |
+|--------|--------------|---------------|--------|
+| Music | Listening history, engagement | Title, artist, genre, mood, activity | Top songs + YouTube links |
+| Movies | Ratings, behavior patterns | Genres, popularity, collaborative signals | Top movies + trailer search |
+
+Core logic lives in `musicrec.js` and `movierec.js`. The Express server in `index.js` handles auth, uploads, and API routes.
+
+---
+
+## Tech stack
+
+| Layer | Technologies |
+|-------|----------------|
+| Frontend | HTML, CSS, vanilla JavaScript |
+| Backend | Node.js, Express |
+| Auth & data | Firebase Authentication, Cloud Firestore |
+| Recommendations | Custom two-tower embeddings (128-d music, 64-d movies), cosine similarity |
+| Integrations | YouTube search for previews |
+| Deployment | Vercel (API + static assets) |
+| Testing | Playwright |
+
+---
+
+## Getting started
+
+### Prerequisites
+
+- Node.js 18+
+- A Firebase project with **Authentication** (Email/Password) and **Firestore** enabled
+
+### 1. Clone and install
+
+```bash
+git clone https://github.com/sayedtmim2013/personalized-recommendation-engine.git
+cd personalized-recommendation-engine
+npm install
+```
+
+### 2. Configure Firebase
+
+1. Create a Firebase project and enable Email/Password auth and Firestore.
+2. Add your web app config to `public/firebase-config.js` (see [FIREBASE_SETUP.md](FIREBASE_SETUP.md)).
+3. Download a Firebase Admin service account JSON and either:
+   - set `FIREBASE_SERVICE_ACCOUNT` to the JSON string in `.env`, or
+   - place the file as `personal-recommendation-engine-firebase-adminsdk.json` in the project root (gitignored — do not commit).
+
+See [FIREBASE_SETUP.md](FIREBASE_SETUP.md) for full environment variable details.
+
+### 3. Run locally
+
+```bash
+npm start
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+### 4. Try recommendations
+
+1. Sign up or log in.
+2. Upload sample data from `sample_music_data.csv` or your own CSV (formats described in `musicrec.js` / `movierec.js`).
+3. Open the music or movie recommendations pages from the dashboard.
+
+---
+
+## API overview
+
+All `/api/*` routes require a valid Firebase ID token (`Authorization: Bearer <token>`).
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/health` | Health check |
+| `GET` | `/api/current-user` | Current authenticated user |
+| `POST` | `/api/upload-music-data` | Upload music catalog CSV |
+| `POST` | `/api/upload-listening-history` | Upload user listening history |
+| `GET` | `/api/recommendations` | Music recommendations for current user |
+| `GET` | `/api/recommendations-with-youtube/:userId` | Music recs with YouTube links |
+| `POST` | `/api/upload-movie-data` | Upload movie ratings/metadata |
+| `GET` | `/api/movie-recommendations/:userId` | Movie recommendations |
+| `GET` | `/api/movie-recommendations-with-youtube/:userId` | Movie recs with YouTube trailers |
+
+---
+
+## Project structure
+
+```
+personalized-recommendation-engine/
+├── public/                 # Frontend pages and assets
+│   ├── index.html          # Landing page
+│   ├── dashboard.html      # User dashboard
+│   ├── music-recommendations.html
+│   ├── movie-recommendations.html
+│   └── firebase-config.js  # Client Firebase config
+├── index.js                # Express server and API routes
+├── musicrec.js             # Music two-tower recommender
+├── movierec.js             # Movie two-tower recommender
+├── sample_music_data.csv   # Sample catalog data
+├── schema.sql              # SQLite schema (legacy/local reference)
+├── Tests/Playwright/       # E2E tests
+├── FIREBASE_SETUP.md       # Firebase configuration guide
+├── DEPLOYMENT_GUIDE.md     # Deployment instructions
+└── vercel.json             # Vercel routing and build config
+```
+
+---
+
+## Scripts
+
+```bash
+npm start          # Run development server (port 3000)
+npm run build      # Run build script
+npx playwright test Tests/Playwright   # Run E2E tests (after installing browsers)
+```
+
+---
+
+## Deployment
+
+Production is configured for **Vercel**. See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for environment variables and deploy steps.
+
+Set `FIREBASE_SERVICE_ACCOUNT` in the Vercel project settings — never commit service account keys to the repository.
+
+---
+
+## Author
+
+**Sayed Tamim Hashemi** — [GitHub @sayedtmim2013](https://github.com/sayedtmim2013)
+
+Built as a portfolio project demonstrating full-stack development, recommendation systems, and cloud deployment.
